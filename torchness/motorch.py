@@ -14,7 +14,7 @@ from torchness.base import TNS, DTNS, NPL
 from torchness.tools import accuracy, f1
 from torchness.devices import get_devices
 from torchness.ckpt import mrg_ckpts
-from torchness.scaled_LR import ScaledLR
+from torchness.scaled import ScaledLR
 from torchness.grad_clipping import GradClipperMAVG
 from torchness.tbwr import TBwr
 
