@@ -90,7 +90,7 @@ def abc_profile(
     b_cosine: bool = False,
     c_cosine: bool = True,
 ) -> torch.Tensor:
-    """3-stage (A,B,C) value profile
+    """3-stage (A,B,C) schedule to obtain a specific value profile
 
     step < a_step_start             -> a_value_start
     A: a_step_start .. a_step_end   -> a_value_start .. a_value_end   (cosine by default)
